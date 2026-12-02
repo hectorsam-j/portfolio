@@ -749,3 +749,177 @@ a:focus-visible {
         transition: none !important;
     }
 }
+/* =========================================
+   FIRST LEGO LEAGUE PAGE STYLING
+   ========================================= */
+
+.robotics-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.robotics-stat {
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: linear-gradient(145deg, var(--panel2), var(--panel));
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.robotics-stat:hover {
+    transform: translateY(-5px);
+    border-color: var(--purple);
+}
+
+.robotics-stat span {
+    display: block;
+    color: var(--gold);
+    font-size: 3rem;
+    font-weight: 900;
+}
+
+.robotics-stat h3 {
+    color: var(--blue);
+    margin-top: 5px;
+}
+
+.robotics-stat p {
+    color: var(--muted);
+}
+
+.robotics-panel {
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: linear-gradient(145deg, var(--panel2), var(--panel));
+}
+
+.robotics-panel p {
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+.robotics-panel p:last-child {
+    margin-bottom: 0;
+}
+
+.robotics-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 28px;
+}
+
+.robotics-gallery img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background: var(--panel);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.robotics-gallery img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(168, 85, 247, 0.2);
+}
+
+@media (max-width: 700px) {
+    .robotics-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .robotics-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .robotics-gallery img {
+        height: 250px;
+    }
+}
+.robotics-gallery img.medal-image {
+    height: 320px;
+    object-fit: contain;
+    padding: 12px;
+    background: var(--panel);
+}
+/* ROBOTICS GALLERY DESIGN */
+
+.robotics-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+    margin-top: 25px;
+}
+
+.robotics-gallery img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background: var(--panel);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.robotics-gallery img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(168, 85, 247, 0.18);
+}
+
+/* Keep the complete medals visible */
+
+.robotics-gallery img.medal-image {
+    height: 320px;
+    object-fit: contain;
+    padding: 12px;
+    background: var(--panel);
+}
+
+/* ROBOTICS VIDEO */
+
+.robotics-video {
+    width: 100%;
+    max-width: 900px;
+    margin: 25px auto;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--panel);
+}
+
+.robotics-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .robotics-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .robotics-gallery {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .robotics-gallery img {
+        height: 250px;
+    }
+
+    .robotics-gallery img.medal-image {
+        height: 320px;
+    }
+}
